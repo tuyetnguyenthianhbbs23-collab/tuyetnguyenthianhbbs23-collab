@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there! I'm Anh Tuyet 👋
 
-<!--
-**tuyetnguyenthianhbbs23-collab/tuyetnguyenthianhbbs23-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I am a third-year student passionate about Data Analytics, Business Intelligence, and technology-driven solutions. I enjoy working with Python, Power BI, and data visualization to transform raw data into meaningful business insights.
 
-Here are some ideas to get you started:
+## 🎯 My Interests
+- Data Analytics & Visualization
+- Artificial Intelligence
+- Business Intelligence
+- Smart Technology
+- Problem Solving through Data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Python (Pandas, NumPy)
+- Power BI
+- Microsoft Excel
+- Data Cleaning & EDA
+- Dashboard Design
+- Critical Thinking
